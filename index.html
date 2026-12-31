@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SlotHub – Đặt sân và phòng học nhóm</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>SlotHub</h1>
+    <p>Chọn một ô trống để đặt sân hoặc phòng học nhóm.</p>
+  </header>
+  <main>
+    <div class="toolbar">
+      <label>Ngày <input type="date" id="date"></label>
+      <label>Loại
+        <select id="type">
+          <option value="">Tất cả</option>
+          <option>Sân thể thao</option>
+          <option>Phòng học</option>
+        </select>
+      </label>
+    </div>
+    <div class="scroll"><table id="grid"></table></div>
+    <h2>Lịch đã đặt</h2>
+    <ul id="list"></ul>
+  </main>
+
+  <dialog id="dialog">
+    <form method="dialog" id="form">
+      <h2 id="slot"></h2>
+      <label>Họ tên <input id="name" required maxlength="40"></label>
+      <label>Số điện thoại <input id="phone" type="tel" required pattern="0[0-9]{9}" title="10 chữ số, bắt đầu bằng 0"></label>
+      <div class="actions">
+        <button type="button" id="close" class="ghost">Đóng</button>
+        <button>Đặt chỗ</button>
+      </div>
+    </form>
+  </dialog>
+<script src="Group-14-67HTTT1-main/js/script.js"></script>
+</body>
+</html>
